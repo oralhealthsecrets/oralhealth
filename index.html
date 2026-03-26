@@ -1,265 +1,289 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Hidden Cause of Bad Breath</title>
+    <meta name="description" content="Discover why brushing isn't enough and the new scientific discovery for healthy oral bacteria.">
+    <style>
+        /* CSS Reset & Base Styles */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+            background-color: #f0f8f8;
+            color: #2d3748;
+            line-height: 1.6;
+            font-size: 18px;
+            -webkit-font-smoothing: antialiased;
+        }
 
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+        /* Layout */
+        .wrapper {
+            width: 100%;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px 15px;
+        }
+        .container {
+            width: 100%;
+            max-width: 600px;
+            background-color: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+            padding: 30px 25px;
+            margin-top: 20px;
+        }
 
-<title>Oral Health Secrets | Discover a New Approach to Fresh Breath</title>
+        /* Typography */
+        h1 {
+            font-size: 28px;
+            font-weight: 800;
+            color: #1a202c;
+            text-align: center;
+            line-height: 1.3;
+            margin-bottom: 12px;
+        }
+        .subhead {
+            font-size: 20px;
+            font-weight: 600;
+            color: #4a5568;
+            text-align: center;
+            font-style: italic;
+            padding-bottom: 25px;
+            margin-bottom: 30px;
+            border-bottom: 1px solid #edf2f7; /* Soft divider */
+        }
+        p {
+            margin-bottom: 20px;
+            color: #333333;
+        }
+        
+        /* Section Spacing & Dividers */
+        .content {
+            padding-bottom: 30px;
+            margin-bottom: 30px;
+            border-bottom: 1px solid #edf2f7; /* Soft divider */
+        }
+        .curiosity {
+            margin-bottom: 20px;
+        }
 
-<meta name="description" content="Discover the modern approach to oral balance and long-lasting fresh breath. Learn how supporting your oral environment may complement your daily dental routine.">
+        .highlight-text {
+            font-weight: bold;
+            color: #2b6cb0;
+        }
+        .warning-text {
+            color: #c53030;
+            font-weight: 600;
+        }
 
-<meta name="robots" content="index, follow">
+        /* Bullet Points */
+        .benefits {
+            list-style: none;
+            margin: 0 0 35px 0;
+            padding: 0;
+            background-color: #f9fbfb; /* Slight background variation */
+            border-radius: 10px;
+            padding: 25px;
+            border: 1px solid #e2e8f0;
+        }
+        .benefits li {
+            position: relative;
+            padding-left: 35px;
+            margin-bottom: 18px;
+            font-size: 18px;
+            font-weight: 500;
+            color: #2d3748;
+        }
+        .benefits li:last-child {
+            margin-bottom: 0;
+        }
+        .benefits li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            top: -2px;
+            color: #38a169;
+            font-size: 22px;
+            font-weight: bold;
+        }
 
-<meta property="og:title" content="Oral Health Secrets">
-<meta property="og:description" content="Discover a modern approach to fresh breath and oral balance.">
-<meta property="og:type" content="website">
+        /* CTA Section (Emphasized) */
+        .cta-container {
+            margin: 0 0 35px 0;
+            padding: 30px 20px;
+            background-color: #fafffa; /* Subtle highlight background */
+            border-radius: 12px;
+            border: 1px solid #f0fdf4;
+            box-shadow: 0 8px 25px rgba(56, 161, 105, 0.08); /* Light shadow */
+            text-align: center;
+        }
+        .urgency-text {
+            font-size: 16px;
+            color: #dd6b20;
+            font-weight: 700;
+            margin-bottom: 18px;
+            line-height: 1.4;
+        }
+        .cta-button {
+            display: block;
+            width: 100%;
+            background-color: #38a169;
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 19px;
+            line-height: 1.3;
+            font-weight: bold;
+            padding: 18px 15px;
+            border-radius: 50px;
+            box-shadow: 0 4px 15px rgba(56, 161, 105, 0.4);
+            transition: all 0.3s ease;
+            animation: pulse 2.5s infinite;
+        }
+        .cta-button:hover, .cta-button:active {
+            background-color: #2f855a;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(56, 161, 105, 0.5);
+        }
+        .micro-trust {
+            font-size: 14px;
+            color: #718096;
+            margin-top: 15px;
+            margin-bottom: 0;
+            font-weight: 500;
+        }
 
-<meta http-equiv="refresh" content="35; url=https://www.checkout-ds24.com/redir/533733/ZeroToAffiliate/">
+        /* Animations */
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.02); }
+            100% { transform: scale(1); }
+        }
 
-<style>
+        /* Trust Elements */
+        .trust-section {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+            padding-top: 10px;
+        }
+        .trust-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 15px;
+            color: #718096;
+            font-weight: 500;
+        }
+        .trust-icon {
+            font-size: 18px;
+        }
 
-html{
-scroll-behavior:smooth;
-}
+        /* Footer / Disclaimer */
+        footer {
+            margin-top: 35px;
+            text-align: center;
+            padding: 0 15px;
+            max-width: 600px;
+        }
+        .disclaimer {
+            font-size: 12px;
+            color: #a0aec0;
+            line-height: 1.5;
+        }
 
-body{
-font-family:Arial,Helvetica,sans-serif;
-background:#f5f7fb;
-margin:0;
-padding:0;
-line-height:1.6;
-color:#333;
-}
-
-.container{
-max-width:850px;
-margin:auto;
-padding:20px;
-}
-
-.hero{
-text-align:center;
-padding:45px 20px;
-}
-
-h1{
-font-size:34px;
-margin-bottom:15px;
-color:#111;
-}
-
-h2{
-color:#111;
-margin-top:0;
-}
-
-p{
-font-size:18px;
-}
-
-.card{
-background:white;
-padding:25px;
-margin-top:25px;
-border-radius:12px;
-box-shadow:0 6px 18px rgba(0,0,0,0.08);
-}
-
-ul{
-text-align:left;
-max-width:600px;
-margin:auto;
-}
-
-.cta{
-display:inline-block;
-background:#ff5a00;
-color:white;
-padding:18px 35px;
-font-size:20px;
-font-weight:bold;
-border-radius:10px;
-text-decoration:none;
-margin:20px 0;
-transition:0.3s;
-}
-
-.cta:hover{
-background:#e14e00;
-transform:scale(1.03);
-}
-
-.trust{
-text-align:center;
-font-size:15px;
-margin-top:20px;
-color:#666;
-}
-
-.faq{
-margin-top:20px;
-}
-
-.faq-item{
-margin-bottom:15px;
-}
-
-footer{
-margin-top:40px;
-padding:30px;
-background:#111;
-color:#bbb;
-font-size:14px;
-text-align:center;
-}
-
-footer p{
-max-width:700px;
-margin:auto;
-margin-bottom:10px;
-}
-
-@media (max-width:600px){
-
-h1{
-font-size:26px;
-}
-
-p{
-font-size:16px;
-}
-
-.cta{
-font-size:18px;
-padding:16px 28px;
-}
-
-}
-
-</style>
-
+        /* Desktop Adjustments */
+        @media (min-width: 600px) {
+            .wrapper {
+                padding: 40px 20px;
+            }
+            .container {
+                padding: 45px 50px;
+            }
+            h1 {
+                font-size: 36px;
+                margin-bottom: 15px;
+            }
+            .subhead {
+                font-size: 22px;
+                margin-bottom: 35px;
+            }
+            p {
+                font-size: 19px;
+            }
+            .cta-container {
+                padding: 40px 30px;
+            }
+            .cta-button {
+                font-size: 21px;
+            }
+            .trust-section {
+                flex-direction: row;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 20px;
+            }
+        }
+    </style>
 </head>
-
 <body>
 
-<div class="container">
+    <div class="wrapper">
+        <main class="container">
+            
+            <h1>Why Your Bad Breath Never Goes Away (Even After Brushing)</h1>
+            <h2 class="subhead">The real cause is not what you think…</h2>
 
-<div class="hero">
+            <section class="content">
+                <p>If you brush, floss, and use mouthwash but still worry about your breath, you are not alone.</p>
+                <p>The truth is, bad breath is caused by stubborn bacteria hiding deep in your mouth. Regular brushing just scratches the surface. It does NOT fully fix the root problem.</p>
+                <p>The real issue lies inside your hidden oral microbiome. <span class="warning-text">If ignored, this issue may get worse over time.</span></p>
+            </section>
 
-<h1>Why Brushing Twice A Day Might Not Be Enough</h1>
+            <section class="curiosity">
+                <p class="highlight-text">But recently, scientists discovered a completely new way to support healthy oral bacteria...</p>
+            </section>
 
-<p>Millions of people brush daily yet still struggle with bad breath and oral discomfort.
-The missing piece might be <b>supporting the natural balance of your oral environment.</b></p>
+            <ul class="benefits">
+                <li>Supports fresh breath</li>
+                <li>Helps gum health</li>
+                <li>Easy daily habit</li>
+            </ul>
 
-<a href="https://www.checkout-ds24.com/redir/533733/ZeroToAffiliate/" class="cta">
-Discover The New Oral Health Approach
-</a>
+            <div class="cta-container">
+                <p class="urgency-text">This simple method is gaining attention quickly… don’t miss out.</p>
+                <a href="https://prodentim24.com/text.php#aff=ZeroToAffiliate" class="cta-button">Watch The 2-Minute Explanation Before It’s Gone</a>
+                <p class="micro-trust">No signup required • Instant access</p>
+            </div>
 
-<div class="trust">
-✔ Secure Checkout &nbsp;&nbsp; ✔ 60-Day Guarantee &nbsp;&nbsp; ✔ Trusted Worldwide
-</div>
+            <div class="trust-section">
+                <div class="trust-item">
+                    <span class="trust-icon">👥</span>
+                    <span>Used by thousands worldwide</span>
+                </div>
+                <div class="trust-item">
+                    <span class="trust-icon">🌱</span>
+                    <span>Natural approach</span>
+                </div>
+                <div class="trust-item">
+                    <span class="trust-icon">🔬</span>
+                    <span>Based on recent scientific findings</span>
+                </div>
+            </div>
 
-</div>
+        </main>
 
-<div class="card">
-
-<h2>Common Problems Many People Experience</h2>
-
-<ul>
-<li>Bad breath returning shortly after brushing</li>
-<li>Occasional gum discomfort</li>
-<li>Dry mouth feeling during the day</li>
-<li>Lack of long-lasting freshness</li>
-</ul>
-
-</div>
-
-<div class="card">
-
-<h2>The Science Behind Oral Balance</h2>
-
-<p>Your mouth contains billions of bacteria forming an ecosystem called the oral microbiome.</p>
-
-<p>Traditional dental products focus on eliminating bacteria completely, but modern research suggests maintaining a healthy balance may be equally important.</p>
-
-<p>Supporting this natural balance may help promote a fresher and more comfortable oral environment.</p>
-
-</div>
-
-<div class="card">
-
-<h2>What You Will Discover Next</h2>
-
-<ul>
-<li>How the oral microbiome works</li>
-<li>The ingredients used in this formula</li>
-<li>How it fits into your daily routine</li>
-<li>Pricing and refund policy</li>
-<li>Full product information on the official website</li>
-</ul>
-
-<a href="https://www.checkout-ds24.com/redir/533733/ZeroToAffiliate/" class="cta">
-View Official Website
-</a>
-
-</div>
-
-<div class="card faq">
-
-<h2>Frequently Asked Questions</h2>
-
-<div class="faq-item">
-<b>Is this a replacement for brushing?</b>
-<p>No. Brushing and flossing remain essential. This approach is designed to complement your existing oral care routine.</p>
-</div>
-
-<div class="faq-item">
-<b>How long before results may be noticed?</b>
-<p>Individual experiences vary depending on lifestyle and oral hygiene habits.</p>
-</div>
-
-<div class="faq-item">
-<b>Is it safe?</b>
-<p>Always consult with your dentist or healthcare professional before trying new supplements.</p>
-</div>
-
-<div class="faq-item">
-<b>Where can I learn more?</b>
-<p>All detailed information including ingredients and usage is available on the official website.</p>
-</div>
-
-</div>
-
-<div style="text-align:center">
-
-<a href="https://www.checkout-ds24.com/redir/533733/ZeroToAffiliate/" class="cta">
-Check Availability Now
-</a>
-
-</div>
-
-</div>
-
-<footer>
-
-<p><b>Affiliate Disclosure:</b> This page contains affiliate links. If you purchase through these links we may earn a commission at no additional cost to you.</p>
-
-<p><b>Medical Disclaimer:</b> The information on this page is provided for educational purposes only and should not replace professional medical advice.</p>
-
-<p>© 2026 Oral Health Educational Resources</p>
-
-</footer>
-
-<script>
-
-document.querySelectorAll("a").forEach(function(link){
-link.addEventListener("click",function(){
-console.log("Affiliate link clicked");
-});
-});
-
-</script>
+        <footer>
+            <p class="disclaimer">This page is for educational purposes only and does not provide medical advice.</p>
+        </footer>
+    </div>
 
 </body>
 </html>
